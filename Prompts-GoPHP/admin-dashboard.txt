@@ -1,0 +1,31 @@
+Now it is time to implement Admin Dashboard
+Please create a Responsive and mobile friendly admin dashboard. let me upload an image, take the image as a reference and create the admin dashboard. 
+Please organize the Controllers, Views and Models properly to avoid the confusion and Conflicts. It is better maintains subfolder called admin like
+
+	Controllers/admin
+	views/admin
+	models/admin
+
+In left sidebar, we can add a collpsable navigation menu like below
+	Content
+	----------
+	Courses
+		- Create
+		- View
+		
+	User Management
+	----------------
+	Users
+		- Create
+		-View
+		
+	Settings
+			
+In users table, create a column called role, by default role of every user is user. Let us create one user with role admin
+
+no need to create a separate login for admin, let us use front end login, based on role please redirect the admin to admin dashboard, if the role is user, please redirect to user dashboard. If admin logout , then redirect front end login
+
+Please implement the user CRUD operation in admin dashboard, please use the same form which we already used in register form to create new users,
+
+In users view, please implement pagination like per page 10 records, in the view table provide an option to Edit and Delete the user. as well as in table provide a search filter , where we can search user based on his username or email or mobile
+

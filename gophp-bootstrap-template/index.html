@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GoPHP Training & Development</title>
+    <meta name="description" content="GoPHP delivers job-ready training, job support, and web/mobile development services." />
+    <link rel="icon" type="image/png" href="/assets/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="/assets/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/assets/favicon/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="container d-flex justify-content-between align-items-center">
+        <span><i class="bi bi-lightning-charge-fill"></i> New batches open for February</span>
+        <span class="d-none d-md-inline">Call: +91 - 8500669933</span>
+      </div>
+    </div>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <img class="logo-img" src="assets/images/logo.png" alt="GoPHP logo" />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+            <li class="nav-item"><a class="nav-link" href="learning-paths.html">Learning Paths</a></li>
+            <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item">
+              <a class="btn btn-primary btn-sm px-3" href="contact.html">Start Learning</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6">
+            <p class="eyebrow"><i class="bi bi-stars"></i> Skill up with industry-ready training</p>
+            <h1 class="display-4 fw-bold">
+              Build career-ready <span class="gradient-text">web & mobile</span> skills fast.
+            </h1>
+            <p class="lead text-muted">
+              GoPHP delivers hands-on training, job support, and modern development services for
+              startups and enterprises. Learn by building real products with mentors.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a class="btn btn-primary btn-lg" href="courses.html">Explore Courses</a>
+              <a class="btn btn-outline-light btn-lg" href="contact.html">Talk to an Advisor</a>
+            </div>
+            <div class="hero-metrics mt-5">
+              <div>
+                <h5>800+</h5>
+                <p>Successful learners</p>
+              </div>
+              <div>
+                <h5>50+</h5>
+                <p>Industry mentors</p>
+              </div>
+              <div>
+                <h5>120+</h5>
+                <p>Live projects</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-card shadow-lg">
+              <div class="d-flex justify-content-between align-items-center">
+                <h6 class="mb-0">Upcoming Cohort</h6>
+                <span class="badge text-bg-warning">Limited seats</span>
+              </div>
+              <h3 class="mt-3">Full Stack + Job Support</h3>
+              <p class="text-muted">
+                12-week mentor-led program with resume reviews, mock interviews, and live capstones.
+              </p>
+              <div class="row g-3">
+                <div class="col-6">
+                  <div class="mini-card">
+                    <i class="bi bi-laptop"></i>
+                    <span>Daily live coding</span>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="mini-card">
+                    <i class="bi bi-rocket"></i>
+                    <span>Career acceleration</span>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="mini-card">
+                    <i class="bi bi-phone"></i>
+                    <span>Mobile app labs</span>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="mini-card">
+                    <i class="bi bi-globe"></i>
+                    <span>Deploy to cloud</span>
+                  </div>
+                </div>
+              </div>
+              <div class="d-flex gap-2 mt-4">
+                <span class="chip">React</span>
+                <span class="chip">Node.js</span>
+                <span class="chip">MongoDB</span>
+                <span class="chip">Laravel</span>
+              </div>
+            </div>
+            <div class="floating-tag">
+              <i class="bi bi-award"></i> 92% placement assistance success
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-blur"></div>
+    </header>
+
+    <section class="trusted">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-4">
+            <h6 class="text-uppercase text-muted">Trusted by teams and learners</h6>
+            <p class="mb-0">Product teams, startups, and freelance talent rely on GoPHP for modern delivery.</p>
+          </div>
+          <div class="col-lg-8">
+            <div class="logo-strip">
+              <span>FinTech Lab</span>
+              <span>HealthStack</span>
+              <span>CloudNova</span>
+              <span>EduFlow</span>
+              <span>RetailOps</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>What we do</h2>
+          <p>Training, job support, and digital product development under one roof.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="service-card">
+              <i class="bi bi-mortarboard"></i>
+              <h5>Trainings</h5>
+              <p>Bootcamps, weekend batches, and corporate upskilling tailored to roles.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="service-card">
+              <i class="bi bi-briefcase"></i>
+              <h5>Job Support</h5>
+              <p>Resume polishing, mock interviews, real project exposure, and referrals.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="service-card">
+              <i class="bi bi-code-slash"></i>
+              <h5>Web Development</h5>
+              <p>Landing pages, SaaS dashboards, and full-stack web apps with clean UX.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="service-card">
+              <i class="bi bi-phone"></i>
+              <h5>Mobile Apps</h5>
+              <p>Cross-platform apps with analytics, push notifications, and API integrations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Courses we provide</h2>
+          <p>Pick a single skill or follow a full learning path. Designed for 2026 market needs.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <a class="course-card course-card-link" href="course-details.html" aria-label="View Frontend Essentials details">
+              <h5>Frontend Essentials</h5>
+              <p>HTML, CSS, Bootstrap, JavaScript, ReactJS, Next.js</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="chip">UI Systems</span>
+                <span class="chip">Modern JS</span>
+                <span class="chip">SEO</span>
+              </div>
+              <div class="course-link-row">
+                <span>View details</span>
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <a class="course-card course-card-link" href="course-details.html" aria-label="View Backend and Databases details">
+              <h5>Backend & Databases</h5>
+              <p>Node.js, MongoDB, PHP, MySQL, Laravel, CodeIgniter</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="chip">APIs</span>
+                <span class="chip">Auth</span>
+                <span class="chip">Deployments</span>
+              </div>
+              <div class="course-link-row">
+                <span>View details</span>
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <a class="course-card course-card-link" href="course-details.html" aria-label="View Python Full Stack details">
+              <h5>Python Full Stack</h5>
+              <p>Python, Django/FastAPI, SQL, REST, Cloud deployment</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="chip">FastAPI</span>
+                <span class="chip">Automation</span>
+                <span class="chip">DevOps</span>
+              </div>
+              <div class="course-link-row">
+                <span>View details</span>
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <a class="course-card course-card-link" href="course-details.html" aria-label="View Data Science details">
+              <h5>Data Science</h5>
+              <p>Python, Pandas, ML basics, analytics dashboards</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="chip">AI Basics</span>
+                <span class="chip">Visualization</span>
+                <span class="chip">Projects</span>
+              </div>
+              <div class="course-link-row">
+                <span>View details</span>
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <a class="course-card course-card-link" href="course-details.html" aria-label="View Mobile Development details">
+              <h5>Mobile Development</h5>
+              <p>React Native, Flutter basics, API integration, app launch</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="chip">iOS</span>
+                <span class="chip">Android</span>
+                <span class="chip">Store</span>
+              </div>
+              <div class="course-link-row">
+                <span>View details</span>
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <a class="course-card course-card-link" href="course-details.html" aria-label="View Career Launch details">
+              <h5>Career Launch</h5>
+              <p>Portfolio building, interviews, system design basics, freelancing</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="chip">Mentoring</span>
+                <span class="chip">Mock Interviews</span>
+                <span class="chip">Hiring</span>
+              </div>
+              <div class="course-link-row">
+                <span>View details</span>
+                <i class="bi bi-arrow-right"></i>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="paths" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Trending learning paths</h2>
+          <p>Role-based tracks that map to today’s most in-demand tech stacks.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="path-card">
+              <h6>Full Stack Web</h6>
+              <p>React + Node + MongoDB + Cloud</p>
+              <span class="tag">12 weeks</span>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="path-card">
+              <h6>PHP Backend Pro</h6>
+              <p>Laravel + MySQL + API design</p>
+              <span class="tag">8 weeks</span>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="path-card">
+              <h6>Data & AI Starter</h6>
+              <p>Python + ML + dashboards</p>
+              <span class="tag">10 weeks</span>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="path-card">
+              <h6>Mobile Builder</h6>
+              <p>React Native + APIs + Deploy</p>
+              <span class="tag">9 weeks</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6 reveal">
+            <div class="feature-grid">
+              <div>
+                <h5>Live mentor rooms</h5>
+                <p>Weekly guidance with industry experts and structured feedback loops.</p>
+              </div>
+              <div>
+                <h5>Capstone delivery</h5>
+                <p>Ship a real product with CI/CD, cloud hosting, and analytics.</p>
+              </div>
+              <div>
+                <h5>Placement sprints</h5>
+                <p>Job support sprints focused on interviews, coding tests, and portfolio polish.</p>
+              </div>
+              <div>
+                <h5>Community access</h5>
+                <p>Lifetime access to alumni groups, hiring alerts, and technical masterclasses.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal">
+            <div class="stats-panel">
+              <h3>Outcome-focused learning</h3>
+              <p>We combine trending tech, live projects, and career coaching to accelerate outcomes.</p>
+              <div class="stats-row">
+                <div>
+                  <h4>4.9/5</h4>
+                  <span>Avg. rating</span>
+                </div>
+                <div>
+                  <h4>70%</h4>
+                  <span>Hire-ready</span>
+                </div>
+                <div>
+                  <h4>24 hrs</h4>
+                  <span>Support SLA</span>
+                </div>
+              </div>
+              <a class="btn btn-primary mt-3" href="contact.html">Get Program Guide</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Recent projects & builds</h2>
+          <p>Teams we build and applications we ship for training and client delivery.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="project-card">
+              <div class="project-tag">Web App</div>
+              <h5>Recruitment ATS Dashboard</h5>
+              <p>Role-based access, analytics, and candidate pipelines.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="project-card">
+              <div class="project-tag">Mobile</div>
+              <h5>Fitness Coaching Platform</h5>
+              <p>Live classes, nutrition plans, and push reminders.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="project-card">
+              <div class="project-tag">EdTech</div>
+              <h5>Skill Tracker Portal</h5>
+              <p>Progress dashboards and adaptive learning recommendations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Student success stories</h2>
+          <p>Real learners, real outcomes, real career transformations.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="testimonial-card">
+              <p>“I switched from support to full-stack in 4 months. The mock interviews were gold.”</p>
+              <div class="d-flex align-items-center gap-3">
+                <div class="avatar">AK</div>
+                <div>
+                  <h6 class="mb-0">Ananya K</h6>
+                  <small class="text-muted">Frontend Developer</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="testimonial-card">
+              <p>“Capstone delivery gave me confidence. I built a real SaaS product.”</p>
+              <div class="d-flex align-items-center gap-3">
+                <div class="avatar">RV</div>
+                <div>
+                  <h6 class="mb-0">Rahul V</h6>
+                  <small class="text-muted">Full Stack Engineer</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal">
+            <div class="testimonial-card">
+              <p>“Job support sessions helped me land interviews quickly. Highly recommend.”</p>
+              <div class="d-flex align-items-center gap-3">
+                <div class="avatar">SP</div>
+                <div>
+                  <h6 class="mb-0">Sonia P</h6>
+                  <small class="text-muted">Data Analyst</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6 reveal">
+            <h2>Ready to start?</h2>
+            <p class="text-muted">Tell us your goal and we will recommend the right track.</p>
+            <ul class="list-unstyled contact-list">
+              <li><i class="bi bi-geo-alt"></i> Hyderabad, TS - 500085</li>
+              <li><i class="bi bi-envelope"></i> info@gophp.in</li>
+              <li><i class="bi bi-telephone"></i> +91 - 8500669933</li>
+            </ul>
+          </div>
+          <div class="col-lg-6 reveal">
+            <form class="contact-form">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <input type="text" class="form-control" placeholder="Full name" />
+                </div>
+                <div class="col-md-6">
+                  <input type="email" class="form-control" placeholder="Email" />
+                </div>
+                <div class="col-12">
+                  <input type="text" class="form-control" placeholder="Interested course" />
+                </div>
+                <div class="col-12">
+                  <textarea class="form-control" rows="4" placeholder="Tell us about your goals"></textarea>
+                </div>
+                <div class="col-12">
+                  <button class="btn btn-primary w-100" type="submit">Request a Callback</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <img class="logo-img footer-logo" src="assets/images/logo.png" alt="GoPHP logo" />
+              <strong>GoPHP</strong>
+            </div>
+            <p>Training, job support, and product development for the modern web.</p>
+          </div>
+          <div class="col-md-4">
+            <h6>Courses</h6>
+            <ul class="list-unstyled">
+              <li>Frontend Essentials</li>
+              <li>Backend & Databases</li>
+              <li>Python Full Stack</li>
+              <li>Data Science</li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h6>Stay connected</h6>
+            <p>Follow our updates and live sessions.</p>
+            <div class="d-flex gap-3">
+              <a href="#" class="social"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="social"><i class="bi bi-instagram"></i></a>
+              <a href="#" class="social"><i class="bi bi-linkedin"></i></a>
+              <a href="#" class="social"><i class="bi bi-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span id="year"></span> GoPHP. All rights reserved.</span>
+          <span>Built with Bootstrap 5.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

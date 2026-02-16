@@ -1,0 +1,16 @@
+Now, our BootStrap template creation is complete. We need to integrate this Bootstrap template into the CodeIgniter framework. 
+
+All the HTML and Asset files are available inside template folder of the project root, 
+
+Organize or move the assets folder into public folder. form public folder link all the assets to our application
+
+Please create the necessary controllers, models, and views to integrate this template.
+
+Create all the HTML files(/templates) in this project as CodeIgniter views. Create routes for each page.
+
+In this  template, the header and the Footer are common for every page. So, you can have a separate header, a separate Footer, and include the header and Footer on different pages.
+
+Highlight the menu item corresponding to the page we visited on the website.
+
+Just please complete the Integration
+

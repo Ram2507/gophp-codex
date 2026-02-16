@@ -1,0 +1,13 @@
+The landing page is excellent . Now it is time to create and design a course landing page. in home page, we are displaying courses in Courses we provide section. if any user clicks on the course we need to display course details. Create a Trendy Course Details Landing Page. 
+This page need to display some sections  like: Who Can Learn this course, Training Features, Student Reviews, Upcoming Batches for this course and
+1.About the Course or Program, with donwload course broucher button
+2. some Quick information about the course like when to start, time, meeting details, Offline or Online
+3. Demo video Section
+4. course curriculum
+5. Call to Action
+Create right sidebar also
+inside the sidebar, we can display some widgets like: course highlights, Related Courses, 
+
+You can also add some creative sections in this course details landing page 
+
+Please organize the sections

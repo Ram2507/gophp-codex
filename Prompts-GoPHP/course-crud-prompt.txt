@@ -1,0 +1,19 @@
+In admin Dashboard, Please implement course CRUD operation
+Let me upload an image which contains all the course information. What ever the content we have in that image, for that content I need a control in admin panel to create and edit
+In the attached image we have many sections of content like below:
+- Quick Info
+- What you will master
+- Course Highlights
+- Download Detailed Syllabus
+- Program curriculum
+- Capstone projects
+- Who this is for
+- Ready to enroll?                
+
+While creating or Editing the course, organize all the content into sections with beautiful User Interface. use cards like design to design every section
+
+Please analyze each and every section, based on sections and content inside the sections prepare a strong table schema, please organize the schema properly. if you want to save this course information in multiple tables please plan tables structure as per that.
+
+For Every course we need to allow Banner Image and Thumbnial, where we can upload the images related to the course.
+Please implement an SEO section to update the SEO information of that course page, Take all the Best inputs to enter the SEO.Provide one more option that, visiblity hidden and show. based on the visiblity setting we can decide whether to display this course or not. Please validate the form. allow only images to upload
+Please analyze the existing project and implement the course CRUD

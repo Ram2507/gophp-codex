@@ -1,0 +1,6 @@
+Now it is time to make all the courses dynamic, Home Page, Courses Page as well as Course Details page
+I have add some random courses in courses table.
+In course details page, please implement a strong SEO pattern, please add JSON+LD pattern also, Make this JSON+LD pattern dynamic based on the content coming form the database table. In courses table we have a slug, based on the slug generate SEO friendly URL pattern.
+
+For every course we are uploading Thumbnial and Banner Image, How can we organize these images, please decide in a best way. In Home page and Course Page, use thumbnails to display the courses. 
+Please implement

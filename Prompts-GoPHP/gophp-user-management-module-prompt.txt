@@ -1,0 +1,35 @@
+Now it is time to implement user management module
+
+This module should contains following features like: User Registration, Login, Forgot Password, Reset Password, Logout, Change Password, Edit Profile, Upload Avatar.
+
+In website header please add a button link for Login. in login page add a link to Register form and also forgot password
+
+Create user Registration form with fields like: username, email, password, confirm_password, gender, mobile and accept terms and conditions.
+Please Validate the registration form. all fields are required. 
+	- email should be unique and it should be valid email.
+	- password should contains special, upper, lower chars and digits combination with minlength 8 and max 20
+	- valid 10 digit mobile number
+	- user needs to accept terms and conditions
+	- repopulate the form data with individual error message if we have any
+Once account created, send an email notification to registered user with an activation link, if user clicks on the activation link, we need to activate his account. After activation redirect user to login page. once account activated the link should get expire.
+
+Create a login form with fields Email and Password. After user Successful login, we need to redirect the user to his dashboard, Here we can provide some more options like: logout, edit profile, change password, upload avatar.
+
+Please implement forgot and reset password functionality. If user raises forgot password, then a link to the registered email to reset his password, once password is updated with that link the link should get expire.
+
+I created database in phpmyadmin
+database host: localhost
+database name: gophp
+database username: root
+database password:
+
+design a users table to store the user information, as per your analysis, if you need any new tables with relationships, please create them. in users table save ip address of the registered user and also created_at(current date and Time)
+
+implement the proper tables and schema for the above requirement
+
+please implement reusable database configuration in our project
+
+Please create Respective Controllers, Models and Views to implement the User Management module. and also implement secured routing
+
+Create a trendy user dashboard. it should be responsive, mobile friendly
+

@@ -1,0 +1,53 @@
+Hello everyone, how are you all? I hope everyone is doing well.
+
+You must have seen the thumbnail and know what we are going to discuss in this section.
+
+Yes, and in this section, we are going to see just how fast we can develop a website using an AI agent.
+
+That is Nothing But Codex => A coding agent. Avaialble with ChatGPT PLUS plan. NOT FREE
+
+This agent works based on a Prompt.
+
+The agent takes total control over the entaire Project, 
+ - and analyzes the files, folders, images, and everything in the project.
+ - which programming language it was developed in. 
+ - Like: Java, .Net, Python, Node, PHP,...
+ - What front end technologies used in
+ 
+If you want to start a new project from scratch. We can tell this agent, "Create a website for me." This website could be for a training institute, or a hospital, school, college, anything.
+Here, you can also explain to this agent that to develop this website, you will use these technologies for the front-end, these technologies for the back-end, and this database. If you can explain this to the agent, that will determine which technologies will be used to create the website.
+
+now I want to create a website. So I'm going to tell to this Agent use the below technologies:
+HTML, CSS, Bootstrap, JavaScript, CodeIgniter A PHP Framework, with MySQL Database
+
+ 
+Even if you don't know any programming language, you can create a web applications, Mobile Applications and others
+
+Generally, we create files and create folders, and after creating them, we place the necessary files inside them.
+
+In your place, this agent can create files, create folders, and also place the necessary files within those folders.
+
+This agent can properly organize all the files and folders in our project.
+
+No Copy & paste work, 
+
+What we need to do now is... we need figure out how to get our work finished with the help of this agent.
+
+=======================
+
+We previously saw in a series how to create a website, but we didn't use an agent there. We used a chatbot like chatgpt, in chatbot, when we given a prompt, it generates some code based on that prompt. We then copy and paste that generated code; 
+
+Here, we need to remember one thing. ChatGPT generates the code for us, after coping the code we need to decide 
+- in which file to add 
+- and where to add in that file.
+
+But an agent is not like that , No Copy & paste work. dont worry about the files, folders, where to add, how to add?
+Because we are using agent. 
+This agent is very intelligent; it can generate code based on the input we provide, it will decide whether to create a new file or modify the code in an existing file. How it Knows, because it is already analyzed our project, SO it Knows everything
+
+Once the agent completes your task, run your application to test it. If the code is generated as you expected, there is no problem,
+If the agent fails to generate the output in the way you expected, you can give it a revised prompt,  If you can provide that, it will recreate the output. AGAIN RUN the application and check the output, do the same until you got the 100%
+
+Finally, remember one thing: the more accurately we can provide the prompt, the more accurately this agent will be able to finish the task for our application. It is all prompt based. We have to be very good in giving Prompt. You must have a complete understanding of your project. 
+
+When you have a complete understanding of your project, you will be able to create a better prompt, so that this agent can also finish your application in a better way.

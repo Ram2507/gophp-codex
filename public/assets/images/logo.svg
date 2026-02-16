@@ -1,0 +1,6 @@
+<svg width="220" height="70" viewBox="0 0 220 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="52" width="220" height="10" rx="5" fill="#F27F2A"/>
+  <text x="10" y="40" font-family="Space Grotesk, sans-serif" font-size="36" font-weight="700" fill="#1F5AA6">Go</text>
+  <text x="70" y="40" font-family="Space Grotesk, sans-serif" font-size="36" font-weight="700" fill="#1F5AA6">PHP</text>
+  <circle cx="58" cy="18" r="6" fill="#F27F2A"/>
+</svg>

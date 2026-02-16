@@ -1,0 +1,17 @@
+Please create a bootstrap template for my GoPHP website
+
+Create a responsive and mobile friendly website
+
+The Main Goal of this website is: Trainings, Job Support, Web Development, Mobile Apps development
+
+The Courses, That we can Provide:
+
+HTML, CSS, Bootstrap, JavaScript, ReactJS, Next.js, Node.js, MongoDB,
+PHP, MySQL, Laravel, CodeIgniter
+Python FullStack
+DataScience
+
+Add different sections in the home page based on the current trends. please do not create a basic website. The website should have a Trendy look to see
+Create Responsive menu bar
+let me upload the load, choose the color combination from the logo, use logo colors in the website
+please create, organize the folders for assets like css, js, images
